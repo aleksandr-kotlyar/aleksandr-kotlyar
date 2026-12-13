@@ -26,11 +26,111 @@
       <path fill="white" d="M-8.6-2.2h3.4V9h-3.4ZM-3-2.2H.3v1.5Q1.5-2.6 4-2.6 8.6-2.6 8.6 2.7V9H5.1V3Q5.1.4 3 .4.5.4.5 3.2V9H-3Z"/>
       <text y="38">LinkedIn</text>
     </g>
+    <radialGradient id="fire">
+      <stop stop-color="#fff68a"/>
+      <stop offset=".33" stop-color="#ff9416" stop-opacity=".95"/>
+      <stop offset=".66" stop-color="#ff6410" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#ff6410" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffe091"/>
+      <stop offset=".46" stop-color="#f8a03e"/>
+      <stop offset="1" stop-color="#a43c12"/>
+    </linearGradient>
+    <linearGradient id="root" x2="0" y2="1">
+      <stop stop-color="#b24a1b"/>
+      <stop offset=".43" stop-color="#ffdc70"/>
+      <stop offset=".68" stop-color="#ff9022"/>
+      <stop offset="1" stop-color="#ad3811"/>
+    </linearGradient>
+    <linearGradient id="steel" x2=".28" y2="1">
+      <stop stop-color="#777885"/>
+      <stop offset=".23" stop-color="#393745"/>
+      <stop offset=".61" stop-color="#161419"/>
+      <stop offset="1" stop-color="#54505b"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#f8922d"/>
+      <stop offset=".18" stop-color="#ffede3"/>
+      <stop offset=".28" stop-color="#ff6513"/>
+      <stop offset=".46" stop-color="#fffdb6"/>
+      <stop offset=".6" stop-color="#ff9029"/>
+      <stop offset="1" stop-color="#d5d9de"/>
+    </linearGradient>
+    <linearGradient id="grip" x2="0" y2="1">
+      <stop stop-color="#ffa943"/>
+      <stop offset=".23" stop-color="#a84c24"/>
+      <stop offset=".63" stop-color="#42170f"/>
+      <stop offset="1" stop-color="#1b1012"/>
+    </linearGradient>
+    <g id="leaf">
+      <path fill="url(#gold)" d="M0 1Q-9-5 0-16Q9-6 0 1Z"/>
+      <path fill="#94321a" opacity=".34" d="M0 1Q-9-5 0-16Q-2-9 0 1Z"/>
+    </g>
+    <g id="bough">
+      <path fill="url(#gold)" d="M100 80C92 62 77 63 63 52Q56 47 47 49Q53 45 61 47L51 38L67 49Q60 43 62 31Q64 46 77 53Q91 58 99 68Q97 55 89 47Q80 39 80 22Q82 35 89 39L90 32L92 43Q103 52 103 67Z"/>
+      <path fill="url(#gold)" d="M91 68Q82 60 68 64Q50 69 44 61Q47 67 57 68L44 77Q55 71 67 69Q61 73 60 81Q66 70 78 68Q83 68 91 72ZM77 55Q84 51 79 42Q79 50 72 52ZM62 39Q67 44 69 36Q68 42 68 45ZM79 22L83 34L75 25L80 28ZM48 64L53 67L45 68Z"/>
+      <path fill="#ffe59a" opacity=".8" d="M56 45C74 56 85 52 96 73C82 55 70 57 56 45ZM82 33Q90 46 98 51Q88 41 82 33Z"/>
+      <use href="#leaf" transform="translate(62 36) rotate(-5) scale(1.09)"/>
+      <use href="#leaf" transform="translate(56 44) rotate(-43) scale(1.14)"/>
+      <use href="#leaf" transform="translate(52 48) rotate(-90) scale(.79)"/>
+      <use href="#leaf" transform="translate(68 39) rotate(34) scale(.66)"/>
+      <use href="#leaf" transform="translate(79 45) rotate(-12) scale(.75)"/>
+      <use href="#leaf" transform="translate(81 29) rotate(-57) scale(.94)"/>
+      <use href="#leaf" transform="translate(80 25) rotate(-10) scale(.74)"/>
+      <use href="#leaf" transform="translate(90 37) rotate(7) scale(.76)"/>
+      <use href="#leaf" transform="translate(48 65) rotate(-42)"/>
+      <use href="#leaf" transform="translate(50 67) rotate(-103)"/>
+      <use href="#leaf" transform="translate(50 73) rotate(-132)"/>
+      <use href="#leaf" transform="translate(62 78) rotate(-146) scale(.83)"/>
+      <use href="#leaf" transform="translate(73 65) rotate(-75) scale(.78)"/>
+    </g>
+    <path id="arc" fill="url(#gold)" d="M45 39C13 74 17 119 54 149C17 127 6 72 45 39Z"/>
+    <g id="roots">
+      <path fill="url(#root)" d="M101 137C98 154 92 160 75 161C58 162 56 172 44 168C54 169 56 162 64 159C54 159 50 165 38 163C47 163 44 154 65 155L81 154C92 152 94 143 96 138Z"/>
+      <path fill="url(#root)" d="M100 145C98 161 81 158 77 166C70 178 67 170 65 183Q64 176 69 172C74 168 70 165 80 162C76 168 65 163 57 174C61 163 72 167 78 160C88 152 94 158 100 145ZM98 152C95 167 81 163 85 175Q84 175 91 183C83 178 86 176 79 183Q84 177 81 173C79 163 93 164 98 152Z"/>
+      <path fill="url(#root)" d="M100 136Q96 146 86 148Q79 149 77 156Q77 148 83 145Q92 141 90 134L94 138L97 127Z"/>
+      <path fill="#de7a26" d="M101 137Q97 124 78 116Q87 117 92 122L89 113Q94 118 100 128Z"/>
+      <path fill="#ffe67d" d="M99 133C97 151 85 158 63 158C83 158 94 149 99 133Z"/>
+    </g>
     <g id="forge">
-      <circle cx="4" cy="-4" r="7" fill="#f39b67"/>
-      <path fill="#7fa7d7" d="M-17 11-5-7 0 0 4-4 17 11Z"/>
-      <path fill="#446698" d="M-17 11-5-7-6 2-3 0 3 11ZM0 5 6-4 17 11H2Z"/>
-      <path fill="#c6e1fa" d="M-10 .5-5-7-.5-.5-5-3-6 0-7.5-1ZM2 2 6-4 10 1.5 6-1Z"/>
+      <g transform="translate(-16 -15) scale(.16)">
+        <ellipse cx="96" cy="98" rx="66" ry="43" fill="url(#fire)"/>
+        <use href="#arc"/>
+        <use href="#arc" transform="translate(200) scale(-1 1)"/>
+        <use href="#bough"/>
+        <use href="#bough" transform="translate(200) scale(-1 1)"/>
+        <path fill="url(#gold)" d="M98 68C93 53 110 50 101 36Q96 31 97 20L91 16L99 18V15H101V18L110 15L102 21C99 33 115 37 106 54Q102 63 104 70Z"/>
+        <use href="#leaf" transform="translate(100 19) scale(.93)"/>
+        <use href="#leaf" transform="translate(95 18) rotate(-52) scale(.86)"/>
+        <use href="#leaf" transform="translate(105 18) rotate(52) scale(.86)"/>
+        <path fill="#ffe057" d="M68 100L51 89L80 97L69 76L93 96L109 65L108 92L134 85L111 98L129 97V100H67Z"/>
+        <path fill="#ff9824" d="M35 81Q41 82 41 87Q36 87 35 81M44 94Q44 90 40 90Q41 95 44 94M55 89L58 94L53 92ZM132 83Q132 89 126 90Q126 84 132 83M147 91L144 96L141 95ZM166 98Q166 104 161 105Q161 99 166 98M49 123L53 130L48 127ZM59 133L64 136L61 138ZM151 123Q151 129 145 130Q145 125 151 123M138 137L142 132L142 136Z"/>
+        <!-- Anvil -->
+        <path fill="url(#steel)" stroke="#fa7b22" stroke-width="1.5" d="M27 101L73 100V126Q38 122 27 101Z"/>
+        <path fill="url(#steel)" stroke="#ffaf66" stroke-width="1.5" d="M71 101H159V111C139 114 124 122 124 134C124 143 136 143 136 159H124C123 150 115 149 100 149S77 150 76 159H64C64 144 78 145 78 135Q78 127 71 125Z"/>
+        <path fill="#b9b6bd" d="M71 105H74V123C88 135 77 143 70 148C77 141 82 132 71 125ZM156 111C140 113 121 122 121 134Q121 142 132 147Q124 141 125 133Q127 119 156 111Z"/>
+        <path fill="url(#edge)" d="M27 101Q36 97 77 98H156L160 103H72L67 107Q43 107 27 101Z"/>
+        <path fill="#292329" d="M132 99H146L148 101H134Z"/>
+        <path fill="#fff5a2" d="M43 101L97 98L134 103H71Z"/>
+        <use href="#roots"/>
+        <use href="#roots" transform="translate(200) scale(-1 1)"/>
+        <path fill="url(#root)" d="M99 164Q90 168 92 178Q83 169 95 161Q99 152 96 141Q99 128 95 110L100 118L105 110Q101 127 104 139Q100 151 107 161Q116 171 107 179Q110 170 103 166C96 177 109 180 100 195C102 182 91 180 99 164Z"/>
+        <path fill="#fff3ac" d="M100 128Q96 145 100 159Q102 149 100 128Z"/>
+        <!-- Hammer -->
+        <g transform="translate(94 88.5) rotate(-24)">
+          <path d="M62-3Q77 2 61 19Q54 26 61 34Q47 27 57 16Q70 4 62-3Z" fill="#b25521" stroke="#351918" stroke-width="1.5"/>
+          <rect x="7" y="-7" width="61" height="14" rx="6" fill="url(#grip)" stroke="#0e0e10" stroke-width="3.5"/>
+          <path stroke="url(#gold)" stroke-width="4" d="M16-8V8M30-8V8M58-8V8"/>
+          <path stroke="#321619" stroke-width="2" d="M36-6L39 6M43-6L46 6M50-6L53 6"/>
+          <path fill="#ffbf5d" d="M20-6H57L55-4H20Z"/>
+          <path fill="url(#steel)" stroke="url(#edge)" stroke-width="2.2" stroke-linejoin="round" d="M-11-14L-7-17H10L12-15V13L-4 13L-11 7Z"/>
+          <path fill="#17141d" d="M-10-12L-5-14V11L-10 7Z"/>
+          <path fill="#e1dfde" d="M-10-13L-7-17H10L12-14L-4-13Z"/>
+          <path fill="#ff8827" d="M-10 7L-4 10L11 12L-4 14Z"/>
+        </g>
+        <path fill="#fff5a2" d="M69 101L90 100L87 97L96 100L115 101L93 102Z"/>
+      </g>
       <text y="38">Ancestral Forge</text>
     </g>
   </defs>
