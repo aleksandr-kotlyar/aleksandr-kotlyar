@@ -1,28 +1,27 @@
 ![Four hikers silhouetted on a mountain ridge at sunset](assets/ridge.svg)
 
-# Hi, I'm Aleksandr 👋
+<h1 align="center">Hi, I'm Aleksandr 👋</h1>
 
-I like improving the tools I use. When they don’t quite fit, I build my own.
+<p align="center">I like improving the tools I use. When they don't quite fit, I build my own.</p>
 
-I work on test infrastructure and developer tooling, mentor engineers, and contribute to [GitLab](https://gitlab.com/aleksandr-kotlyar) and other open-source projects.
+I work on test infrastructure and developer tools. I also mentor QA engineers and contribute to [GitLab](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262417) and [Selene](https://github.com/yashaka/selene/pull/605), a Python library for browser automation.
 
-## Things I’ve built
+## Things I've built
 
-**[Allure History](https://github.com/aleksandr-kotlyar/allure-history-core)**\
-Keep test history across CI runs and publish Allure reports as static pages. No report server required.\
-[GitLab CI/CD](https://github.com/aleksandr-kotlyar/allure-history-gitlab) · [GitHub Actions](https://github.com/aleksandr-kotlyar/allure-history-github)
+**[Allure History](https://github.com/aleksandr-kotlyar/allure-history-core)** preserves test history across CI runs and publishes each report as static HTML. I maintain integrations for [GitLab CI/CD](https://github.com/aleksandr-kotlyar/allure-history-gitlab) and [GitHub Actions](https://github.com/aleksandr-kotlyar/allure-history-github).
 
-**[Coverage Pages Indexer](https://github.com/aleksandr-kotlyar/coverage-indexer)**\
-Track coverage across CI jobs and see how your branch compares with the default branch.
+**[Coverage Pages Indexer](https://github.com/aleksandr-kotlyar/coverage-indexer)** shows how code coverage changes on each branch. It builds a static site from CI artifacts, so you can host the reports yourself without a database.
 
-**[Selenium with Docker and GitLab](https://github.com/aleksandr-kotlyar/python-gitlabci-selenium)**\
-Start running pytest in real browsers on GitLab CI and save screenshots when tests fail.
+**[Selenium with Docker and GitLab](https://github.com/aleksandr-kotlyar/python-gitlabci-selenium)** is a pytest template for running browser tests locally and in GitLab CI. It saves a screenshot and the page source whenever a test fails.
 
-**[Python Test Automation Cookbook](https://github.com/aleksandr-kotlyar/python-test-automation-cookbook)**\
-Recipes for running pytest in CI, publishing Allure reports, and sending results to Slack.
+My **[Python Test Automation Cookbook](https://github.com/aleksandr-kotlyar/python-test-automation-cookbook)** includes recipes for running tests in parallel, logging steps in Allure, and sending test results to Slack.
 
-## After hours
+---
 
-I play World of Warcraft and write Lua addons for it at [Ancestral Forge](https://github.com/ancestral-forge).
+I play World of Warcraft in my spare time. I've written a couple of addons in Lua and maintain [EveryQuest for TBC Anniversary](https://github.com/ancestral-forge/everyquest-tbc-anniversary), which tracks completed quests by zone. I also send patches to projects like [Questie](https://github.com/Questie/Questie/pull/7820) and [Quartz](https://github.com/Nevcairiel/Quartz/pull/109) for bugs I run into while playing.
 
-[GitLab](https://gitlab.com/aleksandr-kotlyar) · [LinkedIn](https://www.linkedin.com/in/aleksandr-kotlyar/)
+<p align="center">
+  <a href="https://gitlab.com/aleksandr-kotlyar"><img src="assets/footer.svg#gitlab" width="32%" height="76" alt="GitLab"></a>
+  <a href="https://www.linkedin.com/in/aleksandr-kotlyar/"><img src="assets/footer.svg#linkedin" width="32%" height="76" alt="LinkedIn"></a>
+  <a href="https://github.com/ancestral-forge"><img src="assets/footer.svg#ancestral-forge" width="32%" height="76" alt="Ancestral Forge"></a>
+</p>
