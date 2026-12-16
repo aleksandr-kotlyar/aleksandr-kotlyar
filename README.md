@@ -8,7 +8,7 @@ I work on test infrastructure and developer tools. I also mentor QA engineers an
 
 ## Things I've built
 
-**[Allure History](https://github.com/aleksandr-kotlyar/allure-history-core)** preserves test history across CI runs and publishes each report as static HTML. I maintain integrations for [GitLab CI/CD](https://github.com/aleksandr-kotlyar/allure-history-gitlab) and [GitHub Actions](https://github.com/aleksandr-kotlyar/allure-history-github).
+**[Allure History](https://github.com/aleksandr-kotlyar/allure-history-core)** preserves test history across CI runs and publishes each report as static HTML. I maintain integrations for [GitLab CI/CD](https://gitlab.com/explore/catalog/aleksandr-kotlyar/allure-history-gitlab) and [GitHub Actions](https://github.com/marketplace/actions/allure-history-for-github-pages).
 
 **[Coverage Pages Indexer](https://github.com/aleksandr-kotlyar/coverage-indexer)** shows how code coverage changes on each branch. It builds a static site from CI artifacts, so you can host the reports yourself without a database.
 
