@@ -4,7 +4,7 @@
 
 <p align="center">I like improving the tools I use. When they don't quite fit, I build my own.</p>
 
-I work on test infrastructure and developer tools. I also mentor QA engineers and contribute to [GitLab](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/262417) and [Selene](https://github.com/yashaka/selene/pull/605), a Python library for browser automation.
+I work on test infrastructure and developer tools. I also mentor QA engineers and contribute to [GitLab](https://gitlab.com/gitlab-org/gitlab/-/merge_requests?state=merged&author_username=aleksandr-kotlyar) and [Selene](https://github.com/yashaka/selene/pulls?q=is%3Apr+is%3Amerged+author%3Aaleksandr-kotlyar), a Python library for browser automation.
 
 ## Things I've built
 
